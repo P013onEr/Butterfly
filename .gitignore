@@ -1,0 +1,10 @@
+node_modules/
+.env
+.DS_Store
+npm-debug.log*
+public/generated/
+data/
+app/dist/
+external/butterfly-app/dist/
+external/butterfly-app/release/
+photo-culling-local/data/
